@@ -1,6 +1,7 @@
 (sym_lib_table
   (version 7)
-  (lib (name "Schema_OriAltium")(type "Altium")(uri "/home/brantt/KiCAD/projetos/PlataformaExperimentalLEPS/Bibliotecas_Footprint_KiCad/Originais_Altium/Componentes.SchLib")(options "")(descr ""))
-  (lib (name "Sensores_LEM")(type "KiCad")(uri "/home/brantt/KiCAD/projetos/PlataformaExperimentalLEPS/Bibliotecas_Footprint_KiCad/Esquemáticos/Sensores_LEM.kicad_sym")(options "")(descr ""))
-  (lib (name "AQ05C-01FTG")(type "KiCad")(uri "/home/brantt/KiCAD/bibliotecas/AQ05C-01FTG/KiCad/AQ05C-01FTG.kicad_sym")(options "")(descr ""))
+  (lib (name "Sensores_LEM")(type "KiCad")(uri "${KIPRJMOD}/libPlatExp/esquemas/Sensores_LEM.kicad_sym")(options "")(descr ""))
+  (lib (name "OPA4171AID")(type "KiCad")(uri "${KIPRJMOD}/libPlatExp/esquemas/OPA4171AID.kicad_sym")(options "")(descr ""))
+  (lib (name "AQ05C-01FTG")(type "KiCad")(uri "${KIPRJMOD}/libPlatExp/esquemas/AQ05C-01FTG.kicad_sym")(options "")(descr ""))
+  (lib (name "1-1634612-1")(type "KiCad")(uri "${KIPRJMOD}/libPlatExp/esquemas/1-1634612-1.kicad_sym")(options "")(descr ""))
 )
