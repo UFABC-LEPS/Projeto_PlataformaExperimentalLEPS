@@ -4,7 +4,7 @@
 fp-info-cache
 *-cache.lib
 _autosave-*
-*.bak
+*-bak
 *.bck
 *~
 ~*.lck
@@ -13,3 +13,4 @@ _autosave-*
 *-save.pro
 *-save.kicad_pcb
 *.tmp
+*.zip

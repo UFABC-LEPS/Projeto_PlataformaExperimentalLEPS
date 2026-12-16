@@ -1,0 +1,6 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Footprint_OriAltium")(type "KiCad")(uri "/home/brantt/KiCAD/projetos/PlataformaExperimentalLEPS/Bibliotecas_Footprint_KiCad/PCB_Componentes.pretty")(options "")(descr "Biblioteca de footprints importada do Altium e convertida externamente"))
+  (lib (name "AQ05C")(type "KiCad")(uri "/home/brantt/KiCAD/bibliotecas/AQ05C-01FTG/AQ05C.pretty")(options "")(descr ""))
+  (lib (name "OPA4171AID")(type "KiCad")(uri "/home/brantt/KiCAD/bibliotecas/OPA4171AID/OPA4171AID.pretty")(options "")(descr ""))
+)
