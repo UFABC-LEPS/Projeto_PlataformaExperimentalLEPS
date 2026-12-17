@@ -1,4 +1,0 @@
-(design_block_lib_table
-  (version 7)
-  (lib (name "3d")(type "KiCad")(uri "${KIPRJMOD}/libPlatExp/3d")(options "")(descr ""))
-)
