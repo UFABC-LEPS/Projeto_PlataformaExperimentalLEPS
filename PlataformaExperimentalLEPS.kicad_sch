@@ -4,6 +4,12 @@
 	(generator_version "9.0")
 	(uuid "f81a97b5-e590-4796-92b5-08a50540d1a4")
 	(paper "A4")
+	(title_block
+		(title "Plataforma de Aquisição Experimental (LEMs Antigo) LEPS")
+		(date "2026-12-17")
+		(rev "0")
+		(company "Laboratório de Eletrônica de Potência e Smart Grids da UFABC")
+	)
 	(lib_symbols
 		(symbol "1-1634612-1:1-1634612-1"
 			(pin_names
