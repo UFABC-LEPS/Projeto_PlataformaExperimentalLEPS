@@ -6,7 +6,7 @@
 	(paper "A2")
 	(title_block
 		(title "Plataforma de Aquisição Experimental (AMCs) LEPS")
-		(date "2026-12-17")
+		(date "2026-12-18")
 		(rev "0")
 		(company "Laboratório de Eletrônica de Potência e Smart Grids da UFABC")
 	)
@@ -4878,9 +4878,9 @@
 		)
 		(uuid "07766004-907f-4c01-ad67-8a1db4ca01e7")
 	)
-	(text "A FAZER:\n\n18/12\nPesquisar, melhorar e adicionar a proteção ligada à Vclamp;"
+	(text "A FAZER:\n\n18/12\nPesquisar, melhorar e adicionar a proteção ligada à Vclamp;\nPesquisar como ligar RSHUNT de 4 pontos nos RSHUNT do canal de corrente;"
 		(exclude_from_sim no)
-		(at 412.75 381.762 0)
+		(at 473.964 369.062 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7977,7 +7977,7 @@
 	)
 	(wire
 		(pts
-			(xy 405.13 290.83) (xy 410.21 290.83)
+			(xy 401.32 290.83) (xy 410.21 290.83)
 		)
 		(stroke
 			(width 0)
@@ -8157,7 +8157,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 290.83) (xy 236.22 290.83)
+			(xy 227.33 290.83) (xy 236.22 290.83)
 		)
 		(stroke
 			(width 0)
@@ -10377,7 +10377,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 290.83) (xy 59.69 290.83)
+			(xy 52.07 290.83) (xy 59.69 290.83)
 		)
 		(stroke
 			(width 0)
@@ -10855,8 +10855,8 @@
 		)
 		(uuid "2875f8d3-e0f8-46d1-8f7c-2843a43bc99d")
 	)
-	(label "PROT"
-		(at 231.14 290.83 0)
+	(label "PROT_B"
+		(at 227.33 290.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11205,8 +11205,8 @@
 		)
 		(uuid "7dab0bd0-cb4d-4d11-b6f4-8e416c816fea")
 	)
-	(label "PROT"
-		(at 54.61 290.83 0)
+	(label "PROT_A"
+		(at 52.07 290.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11625,8 +11625,8 @@
 		)
 		(uuid "f7874c4f-c7cd-44d4-ad55-fc309d668716")
 	)
-	(label "PROT"
-		(at 405.13 290.83 0)
+	(label "PROT_C"
+		(at 401.32 290.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11985,7 +11985,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "02c1eba1-ac4b-4b2a-88e7-f49f6d671436")
-		(property "Reference" "RSHUNT_A"
+		(property "Reference" "RSHUNT_A1"
 			(at 38.1 33.782 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12049,7 +12049,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "RSHUNT_A")
+					(reference "RSHUNT_A1")
 					(unit 1)
 				)
 			)
@@ -12066,7 +12066,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "02c97bd2-bd4a-4330-8ddd-dbc5b798274c")
-		(property "Reference" "RS2_B"
+		(property "Reference" "RS2_B1"
 			(at 98.552 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12130,7 +12130,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "RS2_B")
+					(reference "RS2_B1")
 					(unit 1)
 				)
 			)
@@ -12395,7 +12395,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF"
+		(property "Value" "100nF"
 			(at 320.548 84.582 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12624,7 +12624,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1467eec3-4952-4672-aa41-f842eb39adc8")
-		(property "Reference" "CT2_A"
+		(property "Reference" "CT2_A1"
 			(at 73.406 277.114 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12686,7 +12686,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CT2_A")
+					(reference "CT2_A1")
 					(unit 1)
 				)
 			)
@@ -12714,7 +12714,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF"
+		(property "Value" "100nF"
 			(at 321.818 31.242 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12784,7 +12784,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "196b72d8-8e2f-439a-910d-02a1d6e8d2f6")
-		(property "Reference" "CT4_B"
+		(property "Reference" "CT4_B1"
 			(at 312.166 267.716 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12846,7 +12846,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CT4_B")
+					(reference "CT4_B1")
 					(unit 1)
 				)
 			)
@@ -12864,7 +12864,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c8ae9d2-463a-4c35-b11d-15e975ddb6f8")
-		(property "Reference" "D1_A"
+		(property "Reference" "D1_A1"
 			(at 143.51 246.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12930,7 +12930,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "D1_A")
+					(reference "D1_A1")
 					(unit 1)
 				)
 			)
@@ -13110,7 +13110,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1fcea308-54d8-403a-b9d6-4fd4dda94380")
-		(property "Reference" "CS2_B"
+		(property "Reference" "CS2_B1"
 			(at 242.57 190.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13174,7 +13174,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS2_B")
+					(reference "CS2_B1")
 					(unit 1)
 				)
 			)
@@ -13191,7 +13191,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "215224d1-b685-4521-983f-4b3a52fede07")
-		(property "Reference" "RSHUNT_B"
+		(property "Reference" "RSHUNT_B1"
 			(at 38.1 73.152 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13255,7 +13255,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "RSHUNT_B")
+					(reference "RSHUNT_B1")
 					(unit 1)
 				)
 			)
@@ -13273,7 +13273,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "218a1711-be72-4cbe-ab1e-d8e53f045adb")
-		(property "Reference" "J1_B"
+		(property "Reference" "J1_B1"
 			(at 20.32 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13336,7 +13336,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "J1_B")
+					(reference "J1_B1")
 					(unit 1)
 				)
 			)
@@ -13431,7 +13431,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "232fbe2f-73c5-40f6-bd2b-e281727eecd9")
-		(property "Reference" "CS7_C"
+		(property "Reference" "CS7_C1"
 			(at 493.776 202.946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13495,7 +13495,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS7_C")
+					(reference "CS7_C1")
 					(unit 1)
 				)
 			)
@@ -13512,7 +13512,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "25426dcd-2d17-4edf-9910-fb178034dfd6")
-		(property "Reference" "CS8_B"
+		(property "Reference" "CS8_B1"
 			(at 340.36 203.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13576,7 +13576,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS8_B")
+					(reference "CS8_B1")
 					(unit 1)
 				)
 			)
@@ -13593,7 +13593,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "295d3858-6cad-4402-83de-d8a10461c414")
-		(property "Reference" "RS2_C"
+		(property "Reference" "RS2_C1"
 			(at 98.552 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13657,7 +13657,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "RS2_C")
+					(reference "RS2_C1")
 					(unit 1)
 				)
 			)
@@ -13911,7 +13911,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3013d87e-e701-4ae3-8ff0-1062ae9fb1a7")
-		(property "Reference" "ROFF1_C"
+		(property "Reference" "ROFF1_C1"
 			(at 414.02 293.116 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13973,7 +13973,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "ROFF1_C")
+					(reference "ROFF1_C1")
 					(unit 1)
 				)
 			)
@@ -14150,7 +14150,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "36057573-2a80-4118-81ec-e5f7702b6836")
-		(property "Reference" "CT3_C"
+		(property "Reference" "CT3_C1"
 			(at 471.424 280.416 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14212,7 +14212,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CT3_C")
+					(reference "CT3_C1")
 					(unit 1)
 				)
 			)
@@ -14230,7 +14230,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3847514b-0132-4fad-87b5-d060136865e0")
-		(property "Reference" "J1_A"
+		(property "Reference" "J1_A1"
 			(at 20.32 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14293,7 +14293,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "J1_A")
+					(reference "J1_A1")
 					(unit 1)
 				)
 			)
@@ -14390,7 +14390,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3bc5d002-9b52-4014-8f31-a4983cd92a73")
-		(property "Reference" "CS4_B"
+		(property "Reference" "CS4_B1"
 			(at 227.076 210.312 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14454,7 +14454,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS4_B")
+					(reference "CS4_B1")
 					(unit 1)
 				)
 			)
@@ -14629,7 +14629,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4200a247-d370-4c5a-8284-7664d674a30c")
-		(property "Reference" "J2_B"
+		(property "Reference" "J2_B1"
 			(at 20.32 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14692,7 +14692,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "J2_B")
+					(reference "J2_B1")
 					(unit 1)
 				)
 			)
@@ -15024,7 +15024,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "43a1630e-384a-496b-8c9c-3c0d8cc9964c")
-		(property "Reference" "CS4_A"
+		(property "Reference" "CS4_A1"
 			(at 50.546 210.312 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15088,7 +15088,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS4_A")
+					(reference "CS4_A1")
 					(unit 1)
 				)
 			)
@@ -15105,7 +15105,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "448b02c3-347d-46ba-88c3-c661da21c6e7")
-		(property "Reference" "RS1_B"
+		(property "Reference" "RS1_B1"
 			(at 98.552 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15169,7 +15169,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "RS1_B")
+					(reference "RS1_B1")
 					(unit 1)
 				)
 			)
@@ -15345,7 +15345,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4919583b-eadb-4ed4-bcbe-96d9a0f567e6")
-		(property "Reference" "U1_A"
+		(property "Reference" "U1_A1"
 			(at 111.76 177.8 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -15451,7 +15451,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "U1_A")
+					(reference "U1_A1")
 					(unit 1)
 				)
 			)
@@ -15549,7 +15549,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4aac88c8-ea8f-4a77-829f-fd62c692d47b")
-		(property "Reference" "CS1_B"
+		(property "Reference" "CS1_B1"
 			(at 221.742 189.738 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15613,7 +15613,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS1_B")
+					(reference "CS1_B1")
 					(unit 1)
 				)
 			)
@@ -15631,7 +15631,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4b3f0972-7efa-417b-8349-f97aa5830019")
-		(property "Reference" "CS3_B"
+		(property "Reference" "CS3_B1"
 			(at 242.57 200.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15695,7 +15695,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS3_B")
+					(reference "CS3_B1")
 					(unit 1)
 				)
 			)
@@ -15712,7 +15712,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4bf20d7d-147e-4fa8-85f3-ade3db329198")
-		(property "Reference" "CS8_C"
+		(property "Reference" "CS8_C1"
 			(at 514.35 203.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15776,7 +15776,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS8_C")
+					(reference "CS8_C1")
 					(unit 1)
 				)
 			)
@@ -15874,7 +15874,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4f8fa77c-7955-4616-ab13-68355c909485")
-		(property "Reference" "CS5_C"
+		(property "Reference" "CS5_C1"
 			(at 416.56 210.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15938,7 +15938,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS5_C")
+					(reference "CS5_C1")
 					(unit 1)
 				)
 			)
@@ -15956,7 +15956,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "502f7398-a4e1-4c94-9b7e-a425f9339fa6")
-		(property "Reference" "U1_P"
+		(property "Reference" "U1_P1"
 			(at 302.26 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16022,7 +16022,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "U1_P")
+					(reference "U1_P1")
 					(unit 1)
 				)
 			)
@@ -16118,7 +16118,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5177fa08-0d56-42c0-96b1-582a54d9699d")
-		(property "Reference" "CT1_B"
+		(property "Reference" "CT1_B1"
 			(at 249.936 264.414 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16180,7 +16180,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CT1_B")
+					(reference "CT1_B1")
 					(unit 1)
 				)
 			)
@@ -16439,7 +16439,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "54c3407e-ea03-4ea5-b9db-35313a64a6b7")
-		(property "Reference" "D1_C"
+		(property "Reference" "D1_C1"
 			(at 494.03 246.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16505,7 +16505,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "D1_C")
+					(reference "D1_C1")
 					(unit 1)
 				)
 			)
@@ -16522,7 +16522,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "55bdb168-1007-454e-b4ba-72b19fafd126")
-		(property "Reference" "CS7_B"
+		(property "Reference" "CS7_B1"
 			(at 319.786 202.946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16586,7 +16586,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS7_B")
+					(reference "CS7_B1")
 					(unit 1)
 				)
 			)
@@ -16603,7 +16603,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5604a4b3-a0f7-4295-90ff-4b9591048419")
-		(property "Reference" "RS1_C"
+		(property "Reference" "RS1_C1"
 			(at 98.552 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16667,7 +16667,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "RS1_C")
+					(reference "RS1_C1")
 					(unit 1)
 				)
 			)
@@ -16764,7 +16764,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "57147fa8-5d73-4473-bc7f-643fdd3dffc5")
-		(property "Reference" "U2_A"
+		(property "Reference" "U2_A1"
 			(at 97.79 278.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16925,7 +16925,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "U2_A")
+					(reference "U2_A1")
 					(unit 1)
 				)
 			)
@@ -17100,7 +17100,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5e195c6d-41bd-4b4d-8cfb-571e367ea253")
-		(property "Reference" "CS3_C"
+		(property "Reference" "CS3_C1"
 			(at 416.56 200.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17164,7 +17164,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS3_C")
+					(reference "CS3_C1")
 					(unit 1)
 				)
 			)
@@ -17260,7 +17260,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "609059e5-f1d4-4e6b-ab5e-f18d301cfd25")
-		(property "Reference" "CS5_B"
+		(property "Reference" "CS5_B1"
 			(at 242.57 210.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17324,7 +17324,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS5_B")
+					(reference "CS5_B1")
 					(unit 1)
 				)
 			)
@@ -17342,7 +17342,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "60b61135-a359-43af-b9a4-e0ad1128e0d0")
-		(property "Reference" "CT1_C"
+		(property "Reference" "CT1_C1"
 			(at 423.926 264.414 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17404,7 +17404,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CT1_C")
+					(reference "CT1_C1")
 					(unit 1)
 				)
 			)
@@ -17501,7 +17501,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "61c9beda-4c9b-4581-b7f0-ad81bf35aae6")
-		(property "Reference" "RS2_A"
+		(property "Reference" "RS2_A1"
 			(at 98.552 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17565,7 +17565,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "RS2_A")
+					(reference "RS2_A1")
 					(unit 1)
 				)
 			)
@@ -17744,7 +17744,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "630e76a2-6f45-402e-b4da-3f66ed710610")
-		(property "Reference" "CS1_A"
+		(property "Reference" "CS1_A1"
 			(at 45.212 189.738 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17808,7 +17808,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS1_A")
+					(reference "CS1_A1")
 					(unit 1)
 				)
 			)
@@ -17825,7 +17825,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6315320b-21f0-43fd-be7c-27b03bdd95e8")
-		(property "Reference" "CS8_A"
+		(property "Reference" "CS8_A1"
 			(at 163.83 203.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17889,7 +17889,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS8_A")
+					(reference "CS8_A1")
 					(unit 1)
 				)
 			)
@@ -17908,7 +17908,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "652d0506-2457-4c68-8e66-00f7ff7a30a5")
-		(property "Reference" "J3_A"
+		(property "Reference" "J3_A1"
 			(at 186.69 264.1599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18052,7 +18052,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "J3_A")
+					(reference "J3_A1")
 					(unit 1)
 				)
 			)
@@ -18229,7 +18229,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "68acce90-8531-49ca-b8e4-11f3cef53757")
-		(property "Reference" "RS1_A"
+		(property "Reference" "RS1_A1"
 			(at 98.552 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18293,7 +18293,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "RS1_A")
+					(reference "RS1_A1")
 					(unit 1)
 				)
 			)
@@ -18311,7 +18311,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "68cb3873-6534-405d-9e4e-808e91f115c2")
-		(property "Reference" "CS5_A"
+		(property "Reference" "CS5_A1"
 			(at 66.04 210.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18375,7 +18375,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS5_A")
+					(reference "CS5_A1")
 					(unit 1)
 				)
 			)
@@ -18393,7 +18393,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "69d63702-999f-4d09-ad56-365ac0aa90be")
-		(property "Reference" "CT1_A"
+		(property "Reference" "CT1_A1"
 			(at 73.406 264.414 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18455,7 +18455,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CT1_A")
+					(reference "CT1_A1")
 					(unit 1)
 				)
 			)
@@ -18714,7 +18714,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7582c761-f653-4c9d-b21a-06f5ae1a6a93")
-		(property "Reference" "CS2_A"
+		(property "Reference" "CS2_A1"
 			(at 66.04 190.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18778,7 +18778,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS2_A")
+					(reference "CS2_A1")
 					(unit 1)
 				)
 			)
@@ -18796,7 +18796,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "75f760dc-a1bb-4a28-a5d9-f023de4dbcb9")
-		(property "Reference" "J2_A"
+		(property "Reference" "J2_A1"
 			(at 20.32 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18859,7 +18859,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "J2_A")
+					(reference "J2_A1")
 					(unit 1)
 				)
 			)
@@ -18876,7 +18876,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "789116ad-f8da-497b-916b-b77738ea380d")
-		(property "Reference" "CS6_A"
+		(property "Reference" "CS6_A1"
 			(at 149.86 190.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18940,7 +18940,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS6_A")
+					(reference "CS6_A1")
 					(unit 1)
 				)
 			)
@@ -19040,7 +19040,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "806721a4-0db9-4baa-8193-c6f46dac2a31")
-		(property "Reference" "J2_C"
+		(property "Reference" "J2_C1"
 			(at 20.32 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19103,7 +19103,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "J2_C")
+					(reference "J2_C1")
 					(unit 1)
 				)
 			)
@@ -19120,7 +19120,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "83da85de-8a06-41fe-b277-2fe72b1756d3")
-		(property "Reference" "ROFF2_A"
+		(property "Reference" "ROFF2_A1"
 			(at 129.54 308.356 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19131,7 +19131,7 @@
 			)
 		)
 		(property "Value" "*Olhar tabela"
-			(at 133.096 310.642 90)
+			(at 140.97 308.356 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19182,7 +19182,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "ROFF2_A")
+					(reference "ROFF2_A1")
 					(unit 1)
 				)
 			)
@@ -19545,7 +19545,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8ffc7640-ea58-460c-8dd6-0ef0c32d0098")
-		(property "Reference" "J1_C"
+		(property "Reference" "J1_C1"
 			(at 20.32 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19608,7 +19608,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "J1_C")
+					(reference "J1_C1")
 					(unit 1)
 				)
 			)
@@ -19705,7 +19705,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "91451024-b92a-4051-840a-a8072516a791")
-		(property "Reference" "CT2_C"
+		(property "Reference" "CT2_C1"
 			(at 423.926 277.114 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19767,7 +19767,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CT2_C")
+					(reference "CT2_C1")
 					(unit 1)
 				)
 			)
@@ -19784,7 +19784,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "91aaba2d-df99-403f-843e-a19c059d348a")
-		(property "Reference" "RS3_C"
+		(property "Reference" "RS3_C1"
 			(at 515.62 189.992 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19848,7 +19848,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "RS3_C")
+					(reference "RS3_C1")
 					(unit 1)
 				)
 			)
@@ -19866,7 +19866,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "91ccf232-59f1-48a5-8a4a-e8d43fb61e58")
-		(property "Reference" "CS3_A"
+		(property "Reference" "CS3_A1"
 			(at 66.04 200.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19930,7 +19930,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS3_A")
+					(reference "CS3_A1")
 					(unit 1)
 				)
 			)
@@ -20481,7 +20481,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "97ee91d2-01a1-4234-8c2b-e6743fdb1986")
-		(property "Reference" "J3_B"
+		(property "Reference" "J3_B1"
 			(at 363.22 264.1599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20625,7 +20625,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "J3_B")
+					(reference "J3_B1")
 					(unit 1)
 				)
 			)
@@ -20642,7 +20642,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ae05ea9-0c79-4587-a9dd-fa2b947e8793")
-		(property "Reference" "ROFF2_C"
+		(property "Reference" "ROFF2_C1"
 			(at 480.06 308.356 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20704,7 +20704,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "ROFF2_C")
+					(reference "ROFF2_C1")
 					(unit 1)
 				)
 			)
@@ -20721,7 +20721,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9c2ac184-d141-45c7-b561-3d1793a8b5f3")
-		(property "Reference" "RS3_B"
+		(property "Reference" "RS3_B1"
 			(at 341.63 189.992 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20785,7 +20785,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "RS3_B")
+					(reference "RS3_B1")
 					(unit 1)
 				)
 			)
@@ -21115,7 +21115,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a2aa49c7-dc90-4472-b90b-38fa33984d29")
-		(property "Reference" "CS7_A"
+		(property "Reference" "CS7_A1"
 			(at 143.256 202.946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21179,7 +21179,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS7_A")
+					(reference "CS7_A1")
 					(unit 1)
 				)
 			)
@@ -21276,7 +21276,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a4620dda-fea0-41c1-9536-31c86226b234")
-		(property "Reference" "CS9_A"
+		(property "Reference" "CS9_A1"
 			(at 109.982 33.782 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21340,7 +21340,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS9_A")
+					(reference "CS9_A1")
 					(unit 1)
 				)
 			)
@@ -21595,7 +21595,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9a5ebcc-18f9-4c85-b537-6dcec2872fcf")
-		(property "Reference" "CS1_C"
+		(property "Reference" "CS1_C1"
 			(at 395.732 189.738 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21659,7 +21659,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS1_C")
+					(reference "CS1_C1")
 					(unit 1)
 				)
 			)
@@ -21915,7 +21915,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ae08edf3-3d03-46c5-80a3-49a6f36e080b")
-		(property "Reference" "CT3_B"
+		(property "Reference" "CT3_B1"
 			(at 297.434 280.416 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21977,7 +21977,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CT3_B")
+					(reference "CT3_B1")
 					(unit 1)
 				)
 			)
@@ -22393,7 +22393,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b8779722-5031-4752-ad96-36dea3925490")
-		(property "Reference" "CT4_C"
+		(property "Reference" "CT4_C1"
 			(at 486.156 267.716 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22455,7 +22455,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CT4_C")
+					(reference "CT4_C1")
 					(unit 1)
 				)
 			)
@@ -22473,7 +22473,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b9f31b18-a16f-4e6c-8658-7eaa490bd7c3")
-		(property "Reference" "U1_B"
+		(property "Reference" "U1_B1"
 			(at 288.29 177.8 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -22579,7 +22579,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "U1_B")
+					(reference "U1_B1")
 					(unit 1)
 				)
 			)
@@ -22596,7 +22596,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bafd9dc0-bbc0-4598-9a31-4a4a067b8f79")
-		(property "Reference" "CS6_B"
+		(property "Reference" "CS6_B1"
 			(at 326.39 190.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22660,7 +22660,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS6_B")
+					(reference "CS6_B1")
 					(unit 1)
 				)
 			)
@@ -22835,7 +22835,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bee6fc47-8f14-416f-b44e-6d35c0ff19e1")
-		(property "Reference" "CS9_B"
+		(property "Reference" "CS9_B1"
 			(at 109.982 73.152 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22899,7 +22899,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS9_B")
+					(reference "CS9_B1")
 					(unit 1)
 				)
 			)
@@ -23076,7 +23076,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c18526dd-e6ac-4e37-8466-5f11017adcbd")
-		(property "Reference" "U2_B"
+		(property "Reference" "U2_B1"
 			(at 274.32 278.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23237,7 +23237,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "U2_B")
+					(reference "U2_B1")
 					(unit 1)
 				)
 			)
@@ -23571,7 +23571,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c86c0363-313e-4905-8262-228b67dda02a")
-		(property "Reference" "CT4_A"
+		(property "Reference" "CT4_A1"
 			(at 135.636 267.716 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23633,7 +23633,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CT4_A")
+					(reference "CT4_A1")
 					(unit 1)
 				)
 			)
@@ -23970,7 +23970,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cbfc3c60-3d43-4ae4-a179-44eb2c608cdd")
-		(property "Reference" "D1_B"
+		(property "Reference" "D1_B1"
 			(at 320.04 246.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24036,7 +24036,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "D1_B")
+					(reference "D1_B1")
 					(unit 1)
 				)
 			)
@@ -24289,7 +24289,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cf20bb68-f353-47a5-b171-6430fdb5a179")
-		(property "Reference" "CS9_C"
+		(property "Reference" "CS9_C1"
 			(at 109.982 113.792 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24353,7 +24353,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS9_C")
+					(reference "CS9_C1")
 					(unit 1)
 				)
 			)
@@ -24370,7 +24370,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cfb53406-c878-4098-855c-c3433742bdb0")
-		(property "Reference" "CS4_C"
+		(property "Reference" "CS4_C1"
 			(at 401.066 210.312 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24434,7 +24434,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS4_C")
+					(reference "CS4_C1")
 					(unit 1)
 				)
 			)
@@ -24451,7 +24451,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cfc9fce0-b482-43fc-8b3c-0d82fa0f3b7b")
-		(property "Reference" "CS6_C"
+		(property "Reference" "CS6_C1"
 			(at 500.38 190.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24515,7 +24515,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS6_C")
+					(reference "CS6_C1")
 					(unit 1)
 				)
 			)
@@ -24613,7 +24613,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d0f35e66-db1d-4fe4-bc96-54636aa1d9aa")
-		(property "Reference" "J3_C"
+		(property "Reference" "J3_C1"
 			(at 537.21 264.1599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24757,7 +24757,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "J3_C")
+					(reference "J3_C1")
 					(unit 1)
 				)
 			)
@@ -25014,7 +25014,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4efe63e-bb2e-4eb9-ab8b-725e23cc60f6")
-		(property "Reference" "RSHUNT_C"
+		(property "Reference" "RSHUNT_C1"
 			(at 38.1 113.792 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25078,7 +25078,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "RSHUNT_C")
+					(reference "RSHUNT_C1")
 					(unit 1)
 				)
 			)
@@ -25175,7 +25175,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d58401a4-cfa9-4cf9-b2dd-cb1e5006daf2")
-		(property "Reference" "ROFF1_A"
+		(property "Reference" "ROFF1_A1"
 			(at 63.5 293.116 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25237,7 +25237,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "ROFF1_A")
+					(reference "ROFF1_A1")
 					(unit 1)
 				)
 			)
@@ -26240,7 +26240,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e82af59c-06fb-40e5-9347-f622b5153792")
-		(property "Reference" "CT2_B"
+		(property "Reference" "CT2_B1"
 			(at 249.936 277.114 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26302,7 +26302,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CT2_B")
+					(reference "CT2_B1")
 					(unit 1)
 				)
 			)
@@ -26319,7 +26319,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ea05f1c4-6893-4853-8084-a45203dfd87b")
-		(property "Reference" "CT3_A"
+		(property "Reference" "CT3_A1"
 			(at 120.904 280.416 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26381,7 +26381,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CT3_A")
+					(reference "CT3_A1")
 					(unit 1)
 				)
 			)
@@ -26557,7 +26557,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f0f975ed-3a00-42b4-a10c-49a939d6cffd")
-		(property "Reference" "ROFF1_B"
+		(property "Reference" "ROFF1_B1"
 			(at 240.03 293.116 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26619,7 +26619,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "ROFF1_B")
+					(reference "ROFF1_B1")
 					(unit 1)
 				)
 			)
@@ -26636,7 +26636,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f10dd98c-4bf9-4bda-90e8-64a33836e86d")
-		(property "Reference" "RS3_A"
+		(property "Reference" "RS3_A1"
 			(at 165.1 189.992 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26700,7 +26700,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "RS3_A")
+					(reference "RS3_A1")
 					(unit 1)
 				)
 			)
@@ -26797,7 +26797,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f44201ff-ca05-42c4-adc4-f7b5734e9e6a")
-		(property "Reference" "CS2_C"
+		(property "Reference" "CS2_C1"
 			(at 416.56 190.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26861,7 +26861,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "CS2_C")
+					(reference "CS2_C1")
 					(unit 1)
 				)
 			)
@@ -26956,7 +26956,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f75d305b-e2db-481b-ab7f-10d976fbf4d9")
-		(property "Reference" "ROFF2_B"
+		(property "Reference" "ROFF2_B1"
 			(at 306.07 308.356 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27018,7 +27018,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "ROFF2_B")
+					(reference "ROFF2_B1")
 					(unit 1)
 				)
 			)
@@ -27272,7 +27272,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa82bbe9-7f19-4215-8eaf-280bc642c6eb")
-		(property "Reference" "U1_C"
+		(property "Reference" "U1_C1"
 			(at 462.28 177.8 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -27378,7 +27378,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "U1_C")
+					(reference "U1_C1")
 					(unit 1)
 				)
 			)
@@ -27397,7 +27397,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd7802a1-6630-4e24-bef2-3d445cfcab33")
-		(property "Reference" "U2_C"
+		(property "Reference" "U2_C1"
 			(at 448.31 278.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27558,7 +27558,7 @@
 		(instances
 			(project "CanalAquisicaoAMC"
 				(path "/f81a97b5-e590-4796-92b5-08a50540d1a4"
-					(reference "U2_C")
+					(reference "U2_C1")
 					(unit 1)
 				)
 			)
