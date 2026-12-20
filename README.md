@@ -3,4 +3,6 @@ Este projeto foi pensado para realizar a aquisição de sinais de corrente e ten
 
 # Preview com Estado atual do projeto
 ![Estado atual do esquemático](Preview/PreviewSch2026-12-20.jpg)
+![Estado atual do PCB design (não há PCB design ainda)](Preview/PreviewPCB2026-12-20.jpg)
+
 
