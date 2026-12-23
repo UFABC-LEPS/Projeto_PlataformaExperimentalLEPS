@@ -1,0 +1,6 @@
+* Modelo comportamental simplificado LM7805 (1=VI, 2=GND, 3=VO)
+.subckt LM7805 1 2 3
+R_in 1 2 1k
+E_reg Nreg 2 VALUE = { MAX(0, MIN(5.0, V(1,2) - 2.0)) }
+R_out Nreg 3 0.05
+.ends LM7805

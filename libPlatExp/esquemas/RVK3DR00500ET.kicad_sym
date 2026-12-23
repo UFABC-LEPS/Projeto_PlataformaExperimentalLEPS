@@ -28,7 +28,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FootprintsAutoral:RVK3DR00500ET"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -87,24 +87,6 @@
 		)
 		(symbol "RVK_1_1"
 			(pin bidirectional line
-				(at -6.35 2.54 0)
-				(length 2.54)
-				(name "SP1"
-					(effects
-						(font
-							(size 0.635 0.635)
-						)
-					)
-				)
-				(number ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
 				(at -6.35 -2.54 0)
 				(length 2.54)
 				(name "HC1"
@@ -114,25 +96,7 @@
 						)
 					)
 				)
-				(number ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 5.08 2.54 180)
-				(length 2.54)
-				(name "SP2"
-					(effects
-						(font
-							(size 0.635 0.635)
-						)
-					)
-				)
-				(number ""
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -150,7 +114,43 @@
 						)
 					)
 				)
-				(number ""
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -6.35 2.54 0)
+				(length 2.54)
+				(name "SP1"
+					(effects
+						(font
+							(size 0.635 0.635)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 5.08 2.54 180)
+				(length 2.54)
+				(name "SP2"
+					(effects
+						(font
+							(size 0.635 0.635)
+						)
+					)
+				)
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)

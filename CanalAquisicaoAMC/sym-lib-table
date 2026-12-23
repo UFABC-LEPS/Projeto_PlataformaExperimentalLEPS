@@ -9,4 +9,7 @@
 	(lib (name "LM393BDR") (type "KiCad") (uri "${KIPRJMOD}/../libPlatExp/esquemas/LM393BDR.kicad_sym") (options "") (descr ""))
 	(lib (name "MMBT3904") (type "KiCad") (uri "${KIPRJMOD}/../libPlatExp/esquemas/MMBT3904.kicad_sym") (options "") (descr ""))
 	(lib (name "LM4040CIM3") (type "KiCad") (uri "${KIPRJMOD}/../libPlatExp/esquemas/LM4040CIM3.kicad_sym") (options "") (descr ""))
+	(lib (name "TLA431") (type "KiCad") (uri "${KIPRJMOD}/../libPlatExp/esquemas/TLA431.kicad_sym") (options "") (descr ""))
+	(lib (name "RVK3DR00500ET") (type "KiCad") (uri "${KIPRJMOD}/../libPlatExp/esquemas/RVK3DR00500ET.kicad_sym") (options "") (descr ""))
+	(lib (name "SS14_40V1A") (type "KiCad") (uri "${KIPRJMOD}/../libPlatExp/esquemas/SS14_40V1A.kicad_sym") (options "") (descr ""))
 )

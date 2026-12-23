@@ -1,0 +1,9 @@
+* Modelo SPICE comportamental - Shunt Kelvin 4 terminais (5 mOhm)
+* Referencia: Ohmite RVK3DR00500ET (codigo R00500 = 0.005 Ohm)
+* Ordem dos nos: HC1 HC2 SP1 SP2
+* Obs.: adicione indutancia serie (L_shunt) conforme datasheet, se necessario.
+.subckt RVK3DR00500ET HC1 HC2 SP1 SP2
+R_shunt HC1 HC2 5m
+R_sp1 SP1 HC1 1m
+R_sp2 SP2 HC2 1m
+.ends RVK3DR00500ET

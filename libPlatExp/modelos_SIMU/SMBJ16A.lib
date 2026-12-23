@@ -1,0 +1,5 @@
+* Modelo comportamental simplificado SMBJ16A unidirecional (1=A, 2=K)
+.subckt SMBJ16A 1 2
+D_tvs 1 2 SMBJ16A_D
+.model SMBJ16A_D D(IS=1e-12 N=1.2 RS=0.15 BV=18.5 IBV=1m CJO=1.5n)
+.ends SMBJ16A

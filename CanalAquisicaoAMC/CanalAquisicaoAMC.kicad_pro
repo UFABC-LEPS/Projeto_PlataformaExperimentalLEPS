@@ -679,6 +679,30 @@
           "label": "#",
           "name": "${ITEM_NUMBER}",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Type",
+          "name": "Sim.Type",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Name",
+          "name": "Sim.Name",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Params",
+          "name": "Sim.Params",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Library",
+          "name": "Sim.Library",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -745,7 +769,7 @@
         "uuid": "f81a97b5-e590-4796-92b5-08a50540d1a4"
       }
     ],
-    "used_designators": "#PWR1-49,C1,C8-10,C13-17,CP1-13,CPR1-4,CS10-27,CS1_A1,CS1_B1,CS1_C1,CS2_A1,CS2_B1,CS2_C1,CS3_A1,CS3_B1,CS3_C1,CS4_A1,CS4_B1,CS4_C1,CS5_A1,CS5_B1,CS5_C1,CS6_A1,CS6_B1,CS6_C1,CS7_A1,CS7_B1,CS7_C1,CS8_A1,CS8_B1,CS8_C1,CS9_A1,CS9_B1,CS9_C1,CS_A1-9,CS_B1-9,CS_C1-9,CT1_A1,CT1_B1,CT1_C1,CT2_A1,CT2_B1,CT2_C1,CT3_A1-2,CT3_B1,CT3_C1,CT4_A1-2,CT4_B1,CT4_C1,D1-5,D1_A1,D1_B1,D1_C1,DP1-2,DP_1A1,DP_1B1,DP_1C1,DZ1-2,D_A1-2,D_B1,D_C1,Du1-2,FB1-2,J4-9,J1_A1-2,J1_B1,J1_C1,J2_A1-2,J2_B1,J2_C1,J3_A1-2,J3_B1,J3_C1,JP1-7,L1-2,P1-3,Q1,R1,RA1-30,RB1-20,RBe1,RC1-10,REF**1,RGAIN_A1-2,RHV1-15,RL1SNS2-3,ROFF3-6,ROFF1_A1,ROFF1_B1,ROFF1_C1,ROFF2_A1,ROFF2_B1,ROFF2_C1,ROFF_A1-2,ROFF_B1-2,ROFF_C1-2,RS4-9,RS1_A1,RS1_B1,RS1_C1,RS2_A1,RS2_B1,RS2_C1,RS3_A1,RS3_B1,RS3_C1,RSHUNT2-3,RSHUNT_A1,RSHUNT_B1,RSHUNT_C1,RVK1,RVK_A1,RVK_B1-2,Rdv1-4,Rp1-3,Rp_A1,Rp_B1,Rp_C1,Rpd+1,Rpd\\-1,Rpu1-3,Rref1-2,TP1-3,U1-2,U4-7,U1_A1,U1_B1,U1_C1,U1_P1,U1_PROT1,U1_Pref1,U2_A1,U2_B1,U2_C1,U_A1-2,U_B1-2,U_C1-2,U_P1,U_PROT1,U_Pref1",
+    "used_designators": "#PWR1-49,C1,C8-10,C13-17,CP1-13,CPR1-4,CS10-27,CS1_A1,CS1_B1,CS1_C1,CS2_A1,CS2_B1,CS2_C1,CS3_A1,CS3_B1,CS3_C1,CS4_A1,CS4_B1,CS4_C1,CS5_A1,CS5_B1,CS5_C1,CS6_A1,CS6_B1,CS6_C1,CS7_A1,CS7_B1,CS7_C1,CS8_A1,CS8_B1,CS8_C1,CS9_A1,CS9_B1,CS9_C1,CS_A1-9,CS_B1-9,CS_C1-9,CT1_A1,CT1_B1,CT1_C1,CT2_A1,CT2_B1,CT2_C1,CT3_A1-2,CT3_B1,CT3_C1,CT4_A1-2,CT4_B1,CT4_C1,D1-5,D1_A1,D1_B1,D1_C1,DP1-2,DP_1A1,DP_1B1,DP_1C1,DZ1-2,D_A1-2,D_B1,D_C1,Du1-2,FB1-2,J4-9,J1_A1-2,J1_B1,J1_C1,J2_A1-2,J2_B1,J2_C1,J3_A1-2,J3_B1,J3_C1,JP1-7,JP_A1-2,JP_P1,L1-2,P1-3,Q1,R1,RA1-30,RB1-20,RBe1,RC1-10,REF**1,RGAIN_A1-2,RHV1-15,RL1SNS2-3,ROFF3-6,ROFF1_A1,ROFF1_B1,ROFF1_C1,ROFF2_A1,ROFF2_B1,ROFF2_C1,ROFF_A1-2,ROFF_B1-2,ROFF_C1-2,RS4-9,RS1_A1,RS1_B1,RS1_C1,RS2_A1,RS2_B1,RS2_C1,RS3_A1,RS3_B1,RS3_C1,RSHUNT2-3,RSHUNT_A1,RSHUNT_B1,RSHUNT_C1,RS_A1-3,RS_B1-2,RS_C1-2,RVK1,RVK_A1-2,RVK_B1-2,RVK_C1,R_P1-8,Rdv1-4,Rp1-3,Rp_A1,Rp_B1,Rp_C1,Rpd+1,Rpd\\-1,Rpu1-3,Rref1-2,TP1-3,U1-7,U1_A1,U1_B1,U1_C1,U1_P1,U1_PROT1,U1_Pref1,U2_A1,U2_B1,U2_C1,U_A1-2,U_B1-2,U_C1-2,U_P1,U_PROT1,U_Pref1",
     "variants": []
   },
   "sheets": [
