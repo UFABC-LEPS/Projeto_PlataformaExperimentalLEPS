@@ -21,6 +21,18 @@
     (property "ki_fp_filters" "DWE0016A-IPC_A DWE0016A-IPC_B DWE0016A-IPC_C DWE0016A-MFG" (id 6) (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
+    (property "Sim.Library" "${KIPRJMOD}/../libPlatExp/modelos_SIMU/AMC3302.lib" (id 7) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Sim.Name" "AMC3302DWER" (id 8) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Sim.Device" "SUBCKT" (id 9) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Sim.Pins" "1=DCDC_OUT 2=DCDC_HGND 3=HLDO_IN 4=NC 5=HLDO_OUT 6=INP 7=INN 8=HGND 9=GND 10=OUTN 11=OUTP 12=VDD 13=LDO_OUT 14=DIAG_N 15=DCDC_GND 16=DCDC_IN" (id 10) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
     (symbol "PAMC3302DWER_0_1"
       (polyline
         (pts

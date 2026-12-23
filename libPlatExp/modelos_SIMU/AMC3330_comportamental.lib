@@ -1,0 +1,53 @@
+* Modelo comportamental simplificado AMC3330DWER (TI)
+* Criado para a PlataformaExperimentalLEPS - nao e o modelo oficial da TI.
+* Base: datasheet SBASA34 (AMC3330)
+*   - Entrada diferencial linear: +-1 V (clip em aprox. +-1.25 V de entrada)
+*   - Ganho fixo: 2 V/V  -> saida diferencial +-2.0 V em fundo de escala
+*   - Tensao de modo comum da saida: 1.44 V (referida ao pino GND)
+*   - Largura de banda da saida: aprox. 300 kHz (polo RC de 1a ordem)
+*   - HLDO_OUT: aprox. 3.2 V referido a HGND; LDO_OUT: aprox. 3.3 V ref. a GND
+*   - DCDC_OUT: aprox. 5.0 V referido a HGND (alimenta o HLDO_IN)
+* Simplificacoes: sem ruido, sem offset/erro de ganho, sem CMTI,
+* sem failsafe detalhado e sem diagnostico ativo (DIAG fica em alta
+* impedancia; o pull-up externo define o nivel). A saida so e valida
+* com VDD-GND entre 3.0 V e 5.5 V; abaixo disso o ganho e reduzido
+* proporcionalmente apenas para ajudar a convergencia.
+* Ordem dos nos = pinagem do encapsulamento DWER (16 pinos):
+*   1 DCDC_OUT   2 DCDC_HGND  3 HLDO_IN   4 NC
+*   5 HLDO_OUT   6 INP        7 INN       8 HGND
+*   9 GND       10 OUTN      11 OUTP     12 VDD
+*  13 LDO_OUT   14 DIAG      15 DCDC_GND 16 DCDC_IN
+.subckt AMC3330DWER DCDC_OUT DCDC_HGND HLDO_IN NC HLDO_OUT INP INN HGND
++ GND OUTN OUTP VDD LDO_OUT DIAG DCDC_GND DCDC_IN
+* --- alimentacao lado baixo ---
+R_VDD VDD GND 330
+R_DCDCIN DCDC_IN GND 10k
+E_LDO N_LDO GND VALUE = {3.3*MAX(0,MIN(1,(V(VDD,GND)-2.5)/0.5))}
+R_LDO N_LDO LDO_OUT 1
+R_DCDCGND DCDC_GND GND 0.01
+* --- alimentacao lado alto (isolado) ---
+E_DCDC N_DCDC HGND VALUE = {5.0*MAX(0,MIN(1,(V(VDD,GND)-2.5)/0.5))}
+R_DCDC N_DCDC DCDC_OUT 1
+R_DCDCHGND DCDC_HGND HGND 0.01
+R_HLDOIN HLDO_IN HGND 10k
+E_HLDO N_HLDO HGND VALUE = {3.2*MAX(0,MIN(1,(V(HLDO_IN,HGND)-3.4)/0.5))}
+R_HLDO N_HLDO HLDO_OUT 1
+R_NC NC HGND 1G
+* --- entrada analogica ---
+R_INP INP HGND 800Meg
+R_INN INN HGND 800Meg
+C_INP INP HGND 2p
+C_INN INN HGND 2p
+* --- caminho de sinal: ganho 2, clip +-2.49 V diferencial, polo 300 kHz ---
+E_SIG N_SIG GND VALUE = {MAX(-2.49,MIN(2.49,2*V(INP,INN)))*MAX(0,MIN(1,(V(VDD,GND)-2.5)/0.5))}
+R_BW N_SIG N_FILT 1k
+C_BW N_FILT GND 530p
+E_OUTP N_OUTP GND VALUE = {1.44*MAX(0,MIN(1,(V(VDD,GND)-2.5)/0.5))+0.5*V(N_FILT,GND)}
+E_OUTN N_OUTN GND VALUE = {1.44*MAX(0,MIN(1,(V(VDD,GND)-2.5)/0.5))-0.5*V(N_FILT,GND)}
+R_OUTP N_OUTP OUTP 0.2
+R_OUTN N_OUTN OUTN 0.2
+* --- diagnostico inativo (open-drain desligado) ---
+R_DIAG DIAG GND 1Meg
+* --- caminho DC de altissima impedancia entre os lados (convergencia) ---
+R_ISO HGND GND 1G
+.ends AMC3330DWER

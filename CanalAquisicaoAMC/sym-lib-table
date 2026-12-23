@@ -12,4 +12,7 @@
 	(lib (name "TLA431") (type "KiCad") (uri "${KIPRJMOD}/../libPlatExp/esquemas/TLA431.kicad_sym") (options "") (descr ""))
 	(lib (name "RVK3DR00500ET") (type "KiCad") (uri "${KIPRJMOD}/../libPlatExp/esquemas/RVK3DR00500ET.kicad_sym") (options "") (descr ""))
 	(lib (name "SS14_40V1A") (type "KiCad") (uri "${KIPRJMOD}/../libPlatExp/esquemas/SS14_40V1A.kicad_sym") (options "") (descr ""))
+	(lib (name "LM7805") (type "KiCad") (uri "${KIPRJMOD}/../libPlatExp/esquemas/LM7805.kicad_sym") (options "") (descr ""))
+	(lib (name "SMBJ16A") (type "KiCad") (uri "${KIPRJMOD}/../libPlatExp/esquemas/SMBJ16A.kicad_sym") (options "") (descr ""))
+	(lib (name "AMC3330DWER") (type "KiCad") (uri "${KIPRJMOD}/../libPlatExp/esquemas/AMC3330DWER.kicad_sym") (options "") (descr ""))
 )

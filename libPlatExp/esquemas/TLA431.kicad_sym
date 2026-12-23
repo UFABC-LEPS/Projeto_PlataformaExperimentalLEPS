@@ -98,6 +98,50 @@
 				)
 			)
 		)
+		(property "Sim.Library" "${KIPRJMOD}/../libPlatExp/modelos_SIMU/TL431.lib"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "TL431"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=7 2=11 3=6"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "PTLA431AQDBZR_0_1"
 			(polyline
 				(pts
@@ -263,7 +307,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "/home/brantt/KiCAD/projetos/PlataformaExperimentalLEPS/libPlatExp/modelos_SIMU/TL431.lib"
+		(property "Sim.Library" "${KIPRJMOD}/../libPlatExp/modelos_SIMU/TL431.lib"
 			(at 48.006 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
