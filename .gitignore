@@ -21,3 +21,4 @@ fp-info-cache
 *.history
 *.bak
 *-table.bak
+*.history/
