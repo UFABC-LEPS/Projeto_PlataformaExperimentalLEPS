@@ -1,0 +1,83 @@
+# CanalAquisicaoAMC.kicad_dru
+# Regras customizadas de placing/keepout - projeto LEPS/UFABC
+# Gerado em 24/12/2026 a partir da analise das EVMs TI (SBAU330C/SBAU473A/SLVUDR9).
+#
+# IMPORTANTE - VALORES PROVISORIOS:
+#   ISO = 8mm (clearance e creepage) e um valor de trabalho para o DRC funcionar,
+#   compativel com a geometria do encapsulamento DWER do AMC (fileiras de pads
+#   com bordas internas a 8,1mm). NAO e dimensionamento de seguranca.
+#   Substituir pelo calculo de creepage/clearance da norma aplicavel, com a
+#   tensao de trabalho real entre dominios, antes de fabricar.
+#   Idem para os demais valores marcados PROVISORIO no guia que acompanha.
+#
+# Pre-requisitos (ver guia): criar as netclasses HOT_A/B/C, HV_A/B/C, COLD, PWR, REF
+# e atribuir as nets (padroes no guia). Sem netclass atribuida, a regra nao dispara.
+# Ordem: regras gerais primeiro, especificas depois (a ultima que casa vence).
+
+(version 1)
+
+# ---------------------------------------------------------------------------
+# 1. Piso de fabricacao / borda (geral)
+# ---------------------------------------------------------------------------
+(rule "Borda da placa - cobre afastado"
+    (constraint edge_clearance (min 0.5mm)))
+
+(rule "Courtyard - espaco de montagem"
+    (constraint courtyard_clearance (min 0.2mm)))
+
+# ---------------------------------------------------------------------------
+# 2. Alimentacao do lado frio: trilha nao pode afinar
+#    (largura de roteamento vem da netclass PWR; aqui e o minimo aceito)
+# ---------------------------------------------------------------------------
+(rule "PWR - largura minima de trilha"
+    (constraint track_width (min 0.4mm))
+    (condition "A.hasNetclass('PWR') && A.Type == 'Track'"))
+
+# ---------------------------------------------------------------------------
+# 3. Referencia/clamp longe de trilha de potencia (pads isentos: o resistor
+#    de polarizacao liga os dois mundos legitimamente)
+# ---------------------------------------------------------------------------
+(rule "REF - afastamento de PWR"
+    (constraint clearance (min 1.0mm))
+    (condition "((A.hasNetclass('REF') && B.hasNetclass('PWR')) || (A.hasNetclass('PWR') && B.hasNetclass('REF'))) && A.Type != 'Pad' && B.Type != 'Pad'"))
+
+# ---------------------------------------------------------------------------
+# 4. Area quieta da referencia: nada de trilha de potencia atravessando
+#    (desenhar a rule area REF_QUIET ao redor de LM4040/TLA431 - ver guia)
+# ---------------------------------------------------------------------------
+(rule "REF_QUIET - sem trilha PWR na area da referencia"
+    (constraint disallow track via)
+    (condition "A.hasNetclass('PWR') && A.intersectsArea('REF_QUIET')"))
+
+# ---------------------------------------------------------------------------
+# 5. Divisor de alta tensao x lado baixo do mesmo canal (tracks/vias/zones;
+#    pads isentos porque os resistores da cadeia fazem a ponte legitimamente)
+#    PROVISORIO: 3mm - ajustar pela tensao no topo do divisor.
+# ---------------------------------------------------------------------------
+(rule "HV x HOT do mesmo canal"
+    (constraint clearance (min 3.0mm))
+    (condition "(((A.hasNetclass('HV_A') && B.hasNetclass('HOT_A')) || (A.hasNetclass('HOT_A') && B.hasNetclass('HV_A'))) || ((A.hasNetclass('HV_B') && B.hasNetclass('HOT_B')) || (A.hasNetclass('HOT_B') && B.hasNetclass('HV_B'))) || ((A.hasNetclass('HV_C') && B.hasNetclass('HOT_C')) || (A.hasNetclass('HOT_C') && B.hasNetclass('HV_C')))) && A.Type != 'Pad' && B.Type != 'Pad'"))
+
+# ---------------------------------------------------------------------------
+# 6. BARREIRA DE ISOLACAO: lado quente (qualquer canal) x lado frio
+#    PROVISORIO: 8mm clearance + 8mm creepage - substituir pelo calculo normativo.
+# ---------------------------------------------------------------------------
+(rule "ISOLACAO quente x frio - clearance"
+    (constraint clearance (min 8.0mm))
+    (condition "((A.hasNetclass('HOT_A') || A.hasNetclass('HOT_B') || A.hasNetclass('HOT_C') || A.hasNetclass('HV_A') || A.hasNetclass('HV_B') || A.hasNetclass('HV_C')) && (B.hasNetclass('COLD') || B.hasNetclass('PWR') || B.hasNetclass('REF'))) || ((A.hasNetclass('COLD') || A.hasNetclass('PWR') || A.hasNetclass('REF')) && (B.hasNetclass('HOT_A') || B.hasNetclass('HOT_B') || B.hasNetclass('HOT_C') || B.hasNetclass('HV_A') || B.hasNetclass('HV_B') || B.hasNetclass('HV_C')))"))
+
+(rule "ISOLACAO quente x frio - creepage"
+    (constraint creepage (min 8.0mm))
+    (condition "((A.hasNetclass('HOT_A') || A.hasNetclass('HOT_B') || A.hasNetclass('HOT_C') || A.hasNetclass('HV_A') || A.hasNetclass('HV_B') || A.hasNetclass('HV_C')) && (B.hasNetclass('COLD') || B.hasNetclass('PWR') || B.hasNetclass('REF'))) || ((A.hasNetclass('COLD') || A.hasNetclass('PWR') || A.hasNetclass('REF')) && (B.hasNetclass('HOT_A') || B.hasNetclass('HOT_B') || B.hasNetclass('HOT_C') || B.hasNetclass('HV_A') || B.hasNetclass('HV_B') || B.hasNetclass('HV_C')))"))
+
+# ---------------------------------------------------------------------------
+# 7. ISOLACAO entre canais quentes diferentes (fases diferentes)
+#    PROVISORIO: 8mm clearance + 8mm creepage - idem acima.
+# ---------------------------------------------------------------------------
+(rule "ISOLACAO canal x canal - clearance"
+    (constraint clearance (min 8.0mm))
+    (condition "((A.hasNetclass('HOT_A')) && (B.hasNetclass('HOT_B'))) || ((A.hasNetclass('HOT_B')) && (B.hasNetclass('HOT_A'))) || ((A.hasNetclass('HOT_A')) && (B.hasNetclass('HV_B'))) || ((A.hasNetclass('HV_B')) && (B.hasNetclass('HOT_A'))) || ((A.hasNetclass('HV_A')) && (B.hasNetclass('HOT_B'))) || ((A.hasNetclass('HOT_B')) && (B.hasNetclass('HV_A'))) || ((A.hasNetclass('HV_A')) && (B.hasNetclass('HV_B'))) || ((A.hasNetclass('HV_B')) && (B.hasNetclass('HV_A'))) || ((A.hasNetclass('HOT_A')) && (B.hasNetclass('HOT_C'))) || ((A.hasNetclass('HOT_C')) && (B.hasNetclass('HOT_A'))) || ((A.hasNetclass('HOT_A')) && (B.hasNetclass('HV_C'))) || ((A.hasNetclass('HV_C')) && (B.hasNetclass('HOT_A'))) || ((A.hasNetclass('HV_A')) && (B.hasNetclass('HOT_C'))) || ((A.hasNetclass('HOT_C')) && (B.hasNetclass('HV_A'))) || ((A.hasNetclass('HV_A')) && (B.hasNetclass('HV_C'))) || ((A.hasNetclass('HV_C')) && (B.hasNetclass('HV_A'))) || ((A.hasNetclass('HOT_B')) && (B.hasNetclass('HOT_C'))) || ((A.hasNetclass('HOT_C')) && (B.hasNetclass('HOT_B'))) || ((A.hasNetclass('HOT_B')) && (B.hasNetclass('HV_C'))) || ((A.hasNetclass('HV_C')) && (B.hasNetclass('HOT_B'))) || ((A.hasNetclass('HV_B')) && (B.hasNetclass('HOT_C'))) || ((A.hasNetclass('HOT_C')) && (B.hasNetclass('HV_B'))) || ((A.hasNetclass('HV_B')) && (B.hasNetclass('HV_C'))) || ((A.hasNetclass('HV_C')) && (B.hasNetclass('HV_B')))"))
+
+(rule "ISOLACAO canal x canal - creepage"
+    (constraint creepage (min 8.0mm))
+    (condition "((A.hasNetclass('HOT_A')) && (B.hasNetclass('HOT_B'))) || ((A.hasNetclass('HOT_B')) && (B.hasNetclass('HOT_A'))) || ((A.hasNetclass('HOT_A')) && (B.hasNetclass('HV_B'))) || ((A.hasNetclass('HV_B')) && (B.hasNetclass('HOT_A'))) || ((A.hasNetclass('HV_A')) && (B.hasNetclass('HOT_B'))) || ((A.hasNetclass('HOT_B')) && (B.hasNetclass('HV_A'))) || ((A.hasNetclass('HV_A')) && (B.hasNetclass('HV_B'))) || ((A.hasNetclass('HV_B')) && (B.hasNetclass('HV_A'))) || ((A.hasNetclass('HOT_A')) && (B.hasNetclass('HOT_C'))) || ((A.hasNetclass('HOT_C')) && (B.hasNetclass('HOT_A'))) || ((A.hasNetclass('HOT_A')) && (B.hasNetclass('HV_C'))) || ((A.hasNetclass('HV_C')) && (B.hasNetclass('HOT_A'))) || ((A.hasNetclass('HV_A')) && (B.hasNetclass('HOT_C'))) || ((A.hasNetclass('HOT_C')) && (B.hasNetclass('HV_A'))) || ((A.hasNetclass('HV_A')) && (B.hasNetclass('HV_C'))) || ((A.hasNetclass('HV_C')) && (B.hasNetclass('HV_A'))) || ((A.hasNetclass('HOT_B')) && (B.hasNetclass('HOT_C'))) || ((A.hasNetclass('HOT_C')) && (B.hasNetclass('HOT_B'))) || ((A.hasNetclass('HOT_B')) && (B.hasNetclass('HV_C'))) || ((A.hasNetclass('HV_C')) && (B.hasNetclass('HOT_B'))) || ((A.hasNetclass('HV_B')) && (B.hasNetclass('HOT_C'))) || ((A.hasNetclass('HOT_C')) && (B.hasNetclass('HV_B'))) || ((A.hasNetclass('HV_B')) && (B.hasNetclass('HV_C'))) || ((A.hasNetclass('HV_C')) && (B.hasNetclass('HV_B')))"))
